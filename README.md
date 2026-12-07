@@ -1,4 +1,4 @@
-# PlantVillage Tomato Disease Classification
+# Plant Disease Detection Using CNN
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1tkuJ2BBzHthyCEq4rQ_wqXFnEdq88leE?usp=sharing)
 ![Python](https://img.shields.io/badge/Python-3.x-blue)
